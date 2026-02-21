@@ -1,0 +1,251 @@
+iso 2 country_code,country name,Their capitals,capital_lat,capital_long,distance_from_coastline,is_landlocked,is_island,continent,region,is_coastal_guess,population,gdp,gdp_per_capita,hdi,polity_score,cpi_score
+AW,Aruba,Oranjestad,12.516666666666667,-70.033333,9.97,0,1,North America,Caribbean,1,107359.0,3648573136.0,33984.79,,,
+AF,Afghanistan,Kabul,34.516666666666666,69.183333,1031.81,1,0,Asia,Southern Asia,0,41454761.0,17152234636.0,413.76,0.479,-1.0,17.0
+AO,Angola,Luanda,-8.833333333333334,13.216667,9.96,0,0,Africa,Middle Africa,1,36749906.0,84875162197.0,2309.53,0.588,-2.0,32.0
+AI,Anguilla,The Valley,18.216666666666665,-63.05,9.97,0,1,North America,Caribbean,1,,,,,,
+AX,Åland Islands,Mariehamn,,,,0,1,Europe,Northern Europe,0,,,,,,
+AL,Albania,Tirana,41.31666666666667,19.816667,30.14,0,0,Europe,Southern Europe,0,2745972.0,23547180412.0,8575.17,0.796,9.0,42.0
+AD,Andorra,Andorra la Vella,42.5,1.516667,130.26,1,0,Europe,Southern Europe,0,80856.0,3785067331.0,46812.45,0.868,,
+AE,United Arab Emirates,Abu Dhabi,24.466666666666665,54.366667,9.98,0,0,Asia,Western Asia,1,10483751.0,514130432648.0,49040.69,0.911,-8.0,68.0
+AR,Argentina,Buenos Aires,-34.583333333333336,-58.666667,30.05,0,0,South America,South America,1,45538401.0,646075277525.0,14187.48,0.849,9.0,37.0
+AM,Armenia,Yerevan,40.16666666666666,44.5,298.52,1,0,Asia,Western Asia,0,2964300.0,24085749592.0,8125.27,0.759,7.0,47.0
+AS,American Samoa,Pago Pago,-14.266666666666667,-170.7,9.97,0,1,Oceania,Polynesia,1,47521.0,,,,,
+AQ,Antarctica,,0.0,0.0,,0,0,Antarctica,Antarctica,0,,,,,,
+TF,French Southern and Antarctic Lands,Port-aux-Français,-49.35,70.216667,10.02,0,1,Antarctica,Antarctica,1,,,,,,
+AG,Antigua and Barbuda,Saint John's,17.116666666666667,-61.85,9.97,0,1,North America,Caribbean,1,93316.0,2005785185.0,21494.55,0.788,,
+AU,Australia,Canberra,-35.266666666666666,149.133333,119.96,0,0,Oceania,Australia and New Zealand,0,26652777.0,1728057316695.0,64835.92,0.951,10.0,77.0
+AT,Austria,Vienna,48.2,16.366667,343.74,1,0,Europe,Western Europe,0,9131761.0,511685203845.0,56033.57,0.916,10.0,67.0
+AZ,Azerbaijan,Baku,40.38333333333333,49.866667,704.78,1,0,Asia,Western Asia,0,10153958.0,72428470588.0,7133.03,0.745,-7.0,22.0
+BI,Burundi,Gitega,-3.3666666666666667,29.35,1090.86,1,0,Africa,Eastern Africa,0,13689450.0,2629391599.0,192.07,0.426,-1.0,17.0
+BE,Belgium,Brussels,50.833333333333336,4.333333,70.09,0,0,Europe,Western Europe,0,11787423.0,644655275111.0,54690.09,0.937,8.0,69.0
+BJ,Benin,Porto-Novo,6.483333333333333,2.616667,19.93,0,0,Africa,Western Africa,1,14111034.0,19673290995.0,1394.18,0.52,7.0,45.0
+BF,Burkina Faso,Ouagadougou,12.366666666666667,-1.516667,758.04,1,0,Africa,Western Africa,0,23025776.0,20324617844.0,882.69,0.438,6.0,41.0
+BD,Bangladesh,Dhaka,23.716666666666665,90.4,99.77,0,0,Asia,Southern Asia,1,171466990.0,437415333018.0,2551.02,0.661,-6.0,23.0
+BG,Bulgaria,Sofia,42.68333333333333,23.316667,220.21,0,0,Europe,Eastern Europe,0,6446596.0,102396840296.0,15883.86,0.796,9.0,43.0
+BH,Bahrain,Manama,26.23333333333333,50.566667,0.0,0,1,Asia,Western Asia,1,1577059.0,46192260638.0,29290.13,0.875,-10.0,53.0
+BS,Bahamas,Nassau,25.08333333333333,-77.35,0.0,0,1,North America,Caribbean,1,399440.0,15271300000.0,38231.77,0.812,,65.0
+BA,Bosnia and Herzegovina,Sarajevo,43.86666666666667,18.416667,130.31,0,0,Europe,Southern Europe,0,3185073.0,27592361387.0,8663.02,0.78,,33.0
+BL,Saint Barthélemy,Gustavia,,,,0,1,Europe,Caribbean,0,,,,,,
+SH,"Saint Helena, Ascension and Tristan da Cunha",Jamestown,,,,0,1,Africa,Western Africa,0,,,,,,
+BY,Belarus,Minsk,53.9,27.566667,416.43,1,0,Europe,Eastern Europe,0,9178298.0,72478760370.0,7896.75,0.808,-7.0,33.0
+BZ,Belize,Belmopan,17.25,-88.766667,50.16,0,0,North America,Central America,1,411106.0,3066850000.0,7460.0,0.683,,
+BM,Bermuda,Hamilton,32.28333333333333,-64.783333,9.99,0,1,North America,Northern America,1,64698.0,8579242000.0,132604.44,,,
+BO,Bolivia,Sucre,-16.5,-68.15,319.21,1,0,South America,South America,0,12244159.0,45135398002.0,3686.28,0.692,7.0,28.0
+BQ,Caribbean Netherlands,"Kralendijk,Oranjestad,The Bottom",,,,0,0,North America,Caribbean,0,,,,,10.0,78.0
+BR,Brazil,Brasília,-15.783333333333331,-47.916667,875.53,0,0,South America,South America,0,211140729.0,2191131765684.0,10377.59,0.76,8.0,34.0
+BB,Barbados,Bridgetown,13.1,-59.616667,9.97,0,1,North America,Caribbean,1,282336.0,6720733200.0,23804.02,0.803,,68.0
+BN,Brunei,Bandar Seri Begawan,,,,0,1,Asia,South-Eastern Asia,0,458949.0,15095084686.0,32890.55,0.829,,
+BT,Bhutan,Thimphu,27.466666666666665,89.633333,529.46,1,0,Asia,Southern Asia,0,786385.0,3019253885.0,3839.41,0.666,7.0,72.0
+BV,Bouvet Island,,,,,0,1,Antarctica,Antarctica,0,,,,,,
+BW,Botswana,Gaborone,-24.633333333333333,25.9,698.22,1,0,Africa,Southern Africa,0,2480244.0,19411266967.0,7826.35,0.693,8.0,57.0
+CF,Central African Republic,Bangui,4.366666666666666,18.583333,973.36,1,0,Africa,Middle Africa,0,5152421.0,2555492085.0,495.98,0.387,6.0,24.0
+CA,Canada,Ottawa,45.41666666666666,-75.7,387.37,0,0,North America,Northern America,0,40083484.0,2173339670064.0,54220.33,0.935,10.0,75.0
+CC,Cocos (Keeling) Islands,West Island,,,,0,1,Asia,Australia and New Zealand,0,,,,,,
+CH,Switzerland,Bern,46.91666666666666,7.466667,300.96,1,0,Europe,Western Europe,0,8888093.0,894424821645.0,100631.8,0.967,10.0,81.0
+CL,Chile,Santiago,-33.45,-70.666667,90.3,0,0,South America,South America,0,19658835.0,335518054097.0,17067.04,0.86,10.0,63.0
+CN,China,Beijing,39.91666666666666,116.383333,150.99,0,0,Asia,Eastern Asia,0,1410710000.0,18270356654533.0,12951.18,0.788,-7.0,43.0
+CI,Ivory Coast,Yamoussoukro,,,,0,0,Africa,Western Africa,0,31165654.0,79618056323.0,2554.67,0.55,4.0,45.0
+CM,Cameroon,Yaoundé,3.866666666666666,11.516667,200.35,0,0,Africa,Middle Africa,0,28372687.0,49279410982.0,1736.86,0.587,-5.0,26.0
+CD,DR Congo,Kinshasa,,,,0,0,Africa,Middle Africa,0,105789731.0,67006756666.0,633.4,0.479,-3.0,20.0
+CG,Congo,Brazzaville,,,,0,0,Africa,Middle Africa,0,6182885.0,15321055818.0,2477.98,0.574,-4.0,23.0
+CK,Cook Islands,Avarua,-21.2,-159.766667,9.97,0,1,Oceania,Polynesia,1,,,,,,
+CO,Colombia,Bogotá,4.6,-74.083333,341.02,0,0,South America,South America,0,52321152.0,366291836137.0,7000.84,0.758,7.0,39.0
+KM,Comoros,Moroni,-11.7,43.233333,0.0,0,1,Africa,Eastern Africa,1,850387.0,1430523435.0,1682.2,0.558,-3.0,21.0
+CV,Cape Verde,Praia,14.916666666666666,-23.516667,9.97,0,1,Africa,Western Africa,1,522331.0,2539203428.0,4861.29,0.662,10.0,62.0
+CR,Costa Rica,San José,9.933333333333334,-84.083333,59.81,0,0,North America,Central America,0,5105525.0,86497941438.0,16942.03,0.809,10.0,58.0
+CU,Cuba,Havana,23.116666666666667,-82.35,9.98,0,1,North America,Caribbean,1,11019931.0,,,,-5.0,41.0
+CW,Curaçao,Willemstad,12.1,-68.916667,9.97,0,1,North America,Caribbean,1,155800.0,3281419347.0,21061.74,,,
+CX,Christmas Island,Flying Fish Cove,-10.416666666666666,105.716667,0.0,0,1,Asia,Australia and New Zealand,1,,,,,,
+KY,Cayman Islands,George Town,19.3,-81.383333,9.97,0,1,North America,Caribbean,1,73038.0,7139428557.0,97749.51,,,
+CY,Cyprus,Nicosia,35.166666666666664,33.366667,19.99,0,1,Europe,Western Asia,0,1344976.0,33886930712.0,36551.42,0.903,10.0,56.0
+CZ,Czechia,Prague,,,,1,0,Europe,Eastern Europe,0,10864042.0,343206568134.0,31591.06,0.895,9.0,56.0
+DE,Germany,Berlin,52.516666666666666,13.4,149.96,0,0,Europe,Western Europe,0,83901923.0,4525703903627.0,53940.41,0.942,10.0,75.0
+DJ,Djibouti,Djibouti,11.583333333333334,43.15,9.97,0,0,Africa,Eastern Africa,1,1152944.0,3917150480.0,3397.52,0.509,3.0,31.0
+DM,Dominica,Roseau,15.3,-61.4,9.97,0,1,North America,Caribbean,1,66510.0,659311111.0,9912.96,0.742,7.0,60.0
+DK,Denmark,Copenhagen,55.66666666666666,12.583333,0.0,0,0,Europe,Northern Europe,1,5946952.0,407091920305.0,68453.88,0.948,10.0,90.0
+DO,Dominican Republic,Santo Domingo,18.466666666666665,-69.9,9.97,0,0,North America,Caribbean,1,11331265.0,120456239153.0,10630.43,0.767,7.0,36.0
+DZ,Algeria,Algiers,36.75,3.05,10.0,0,0,Africa,Northern Africa,1,46164219.0,247626161016.0,5364.03,0.745,2.0,34.0
+EC,Ecuador,Quito,-0.2166666666666666,-78.5,169.53,0,0,South America,South America,0,17980083.0,121147057000.0,6737.85,0.765,5.0,32.0
+EG,Egypt,Cairo,30.05,31.25,120.51,0,0,Africa,Northern Africa,1,114535772.0,395926075163.0,3456.79,0.728,-4.0,30.0
+ER,Eritrea,Asmara,15.333333333333334,38.933333,70.0,0,0,Africa,Eastern Africa,0,3470390.0,,,0.492,-7.0,13.0
+EH,Western Sahara,El Aaiún,27.153611,-13.203333,20.04,0,0,Africa,Northern Africa,0,,,,,,
+ES,Spain,Madrid,40.4,-3.683333,312.53,0,0,Europe,Southern Europe,0,48347910.0,1620090734956.0,33509.01,0.911,10.0,56.0
+EE,Estonia,Tallinn,59.43333333333333,24.716667,10.04,0,0,Europe,Northern Europe,1,1370286.0,41291245222.0,30133.3,0.899,9.0,76.0
+ET,Ethiopia,Addis Ababa,9.033333333333331,38.7,509.19,1,0,Africa,Eastern Africa,0,128691692.0,,,0.498,1.0,37.0
+FI,Finland,Helsinki,60.16666666666666,24.933333,10.04,0,0,Europe,Northern Europe,1,5583911.0,294950618733.0,52821.51,0.94,10.0,88.0
+FJ,Fiji,Suva,-18.133333333333333,178.416667,0.0,0,1,Oceania,Melanesia,1,924145.0,5442046552.0,5888.74,0.73,2.0,55.0
+FK,Falkland Islands,Stanley,-51.7,-57.85,10.02,0,1,South America,South America,1,,,,,,
+FR,France,Paris,48.86666666666667,2.333333,149.84,0,0,Europe,Western Europe,0,68287487.0,3051831611384.0,44690.93,0.91,10.0,67.0
+FO,Faroe Islands,Tórshavn,62.0,-6.766667,10.04,0,1,Europe,Northern Europe,1,54439.0,3907323961.0,71774.35,,,
+FM,Micronesia,Palikir,,,,0,1,Oceania,Micronesia,0,112630.0,443916782.0,3941.37,0.628,,
+GA,Gabon,Libreville,0.3833333333333333,9.45,9.96,0,0,Africa,Middle Africa,1,2484789.0,20055720403.0,8071.4,0.706,3.0,27.0
+GB,United Kingdom,London,51.5,-0.083333,60.28,0,1,Europe,Northern Europe,0,68492000.0,3369861888972.0,49200.81,0.929,8.0,71.0
+GE,Georgia,Tbilisi,41.68333333333333,44.833333,260.43,0,0,Asia,Western Asia,0,3715483.0,30777833600.0,8283.67,0.812,7.0,53.0
+GG,Guernsey,St. Peter Port,49.45,-2.533333,0.0,0,1,Europe,Northern Europe,1,,,,,,
+GH,Ghana,Accra,5.55,-0.216667,9.96,0,0,Africa,Western Africa,1,33787914.0,80547146878.0,2383.9,0.602,8.0,42.0
+GI,Gibraltar,Gibraltar,36.13333333333333,-5.35,10.0,0,0,Europe,Southern Europe,1,38471.0,,,,,
+GN,Guinea,Conakry,9.5,-13.7,0.0,0,0,Africa,Western Africa,1,14405468.0,22407615556.0,1555.49,0.465,4.0,28.0
+GP,Guadeloupe,Basse-Terre,,,,0,1,North America,Caribbean,0,,,,,,
+GM,Gambia,Banjul,,,,0,0,Africa,Western Africa,0,2697845.0,2396111020.0,888.16,0.5,4.0,38.0
+GW,Guinea-Bissau,Bissau,11.85,-15.583333,9.97,0,0,Africa,Western Africa,1,2153339.0,2077816134.0,964.93,0.483,6.0,21.0
+GQ,Equatorial Guinea,Malabo,3.75,8.783333,9.96,0,0,Africa,Middle Africa,1,1847549.0,12337550583.0,6677.79,0.592,-6.0,13.0
+GR,Greece,Athens,37.98333333333333,23.733333,10.02,0,0,Europe,Southern Europe,1,10405588.0,243498333237.0,23400.73,0.893,10.0,49.0
+GD,Grenada,St. George's,12.05,-61.75,9.97,0,1,North America,Caribbean,1,117081.0,1323985600.0,11308.29,0.766,,56.0
+GL,Greenland,Nuuk,64.18333333333334,-51.75,10.04,0,1,North America,Northern America,1,56865.0,3326544174.0,58498.97,,,
+GT,Guatemala,Guatemala City,14.616666666666667,-90.516667,79.74,0,0,North America,Central America,0,18124838.0,104368413483.0,5758.31,0.627,8.0,25.0
+GF,French Guiana,Cayenne,,,,0,0,South America,South America,0,,,,,,
+GU,Guam,Hagåtña,13.466666666666669,144.733333,9.97,0,1,Oceania,Micronesia,1,166506.0,,,,,
+GY,Guyana,Georgetown,6.8,-58.15,9.96,0,0,South America,South America,1,826353.0,16918503597.0,20473.7,0.714,7.0,39.0
+HK,Hong Kong,City of Victoria,0.0,0.0,,0,0,Asia,Eastern Asia,0,7536100.0,381066399066.0,50565.46,0.952,,74.0
+HM,Heard Island and McDonald Islands,,0.0,0.0,,0,1,Oceania,Australia and New Zealand,0,,,,,,
+HN,Honduras,Tegucigalpa,14.1,-87.216667,79.78,0,0,North America,Central America,0,10644851.0,34355805527.0,3227.46,0.625,7.0,22.0
+HR,Croatia,Zagreb,45.8,16.0,120.83,0,0,Europe,Southern Europe,0,3859686.0,84393795502.0,21865.46,0.878,9.0,47.0
+HT,Haiti,Port-au-Prince,18.53333333333333,-72.333333,10.0,0,0,North America,Caribbean,1,11637398.0,19850585722.0,1705.76,0.535,5.0,16.0
+HU,Hungary,Budapest,47.5,19.083333,426.88,1,0,Europe,Eastern Europe,0,9592186.0,214022571311.0,22312.18,0.851,10.0,41.0
+ID,Indonesia,Jakarta,-6.166666666666667,106.816667,9.96,0,0,Asia,South-Eastern Asia,1,281190067.0,1371169301563.0,4876.31,0.713,9.0,37.0
+IM,Isle of Man,Douglas,54.15,-4.483333,0.0,0,1,Europe,Northern Europe,1,84165.0,,,,,
+IN,India,New Delhi,28.6,77.2,846.52,0,0,Asia,Southern Asia,0,1438069596.0,3638489096033.0,2530.12,0.644,9.0,38.0
+IO,British Indian Ocean Territory,Diego Garcia,-7.3,72.4,0.0,0,0,Asia,Eastern Africa,1,,,,,9.0,38.0
+IE,Ireland,Dublin,53.31666666666667,-6.233333,10.03,0,1,Europe,Northern Europe,1,5307600.0,551394889339.0,103887.8,0.945,10.0,77.0
+IR,Iran,Tehran,35.7,51.416667,621.87,0,0,Asia,Southern Asia,0,90608707.0,404625655076.0,4465.64,0.774,-7.0,23.0
+IQ,Iraq,Baghdad,33.333333333333336,44.4,504.79,0,0,Asia,Western Asia,0,45074049.0,268881051643.0,5965.32,0.673,6.0,26.0
+IS,Iceland,Reykjavik,64.15,-21.95,10.04,0,1,Europe,Northern Europe,1,393349.0,31452223861.0,79960.1,0.956,,77.0
+IL,Israel,Jerusalem,31.766666666666666,35.233333,60.04,0,0,Asia,Western Asia,0,9849000.0,512184638998.0,52003.72,0.919,6.0,64.0
+IT,Italy,Rome,41.9,12.483333,30.04,0,0,Europe,Southern Europe,0,58993475.0,2304605139862.0,39065.42,0.906,10.0,54.0
+JM,Jamaica,Kingston,18.0,-76.8,9.97,0,1,North America,Caribbean,1,2839786.0,19423355367.0,6839.73,0.709,9.0,44.0
+JE,Jersey,Saint Helier,49.18333333333333,-2.1,10.02,0,1,Europe,Northern Europe,1,,,,,,
+JO,Jordan,Amman,31.95,35.933333,110.22,0,0,Asia,Western Asia,0,11439213.0,51088476338.0,4466.08,0.736,-3.0,49.0
+JP,Japan,Tokyo,35.68333333333333,139.75,10.02,0,1,Asia,Eastern Asia,1,124516650.0,4213167237905.0,33836.18,0.92,10.0,71.0
+KZ,Kazakhstan,Astana,51.16666666666666,71.416667,1685.49,1,0,Asia,Central Asia,0,20330104.0,261840101059.0,12879.43,0.811,-6.0,40.0
+KE,Kenya,Nairobi,-1.2833333333333332,36.816667,410.61,0,0,Africa,Eastern Africa,0,55339003.0,108038588970.0,1952.3,0.601,9.0,32.0
+KG,Kyrgyzstan,Bishkek,42.86666666666667,74.6,,1,0,Asia,Central Asia,0,7099750.0,15180842369.0,2138.22,0.701,8.0,25.0
+KH,Cambodia,Phnom Penh,11.55,104.916667,139.69,0,0,Asia,South-Eastern Asia,1,17423880.0,42335646895.0,2429.75,0.593,-4.0,21.0
+KI,Kiribati,South Tarawa,-0.8833333333333333,169.533333,0.0,0,1,Oceania,Micronesia,1,132530.0,288610732.0,2177.7,0.623,,
+KN,Saint Kitts and Nevis,Basseterre,17.3,-62.716667,9.97,0,1,North America,Caribbean,1,46758.0,1056751851.0,22600.45,0.777,,
+KR,South Korea,Seoul,37.55,126.983333,30.13,0,0,Asia,Eastern Asia,1,51712619.0,1712792854202.0,33121.37,0.925,8.0,64.0
+XK,Kosovo,Pristina,42.66666666666666,21.166667,171.29,1,0,Europe,Southern Europe,0,1682668.0,10468220306.0,6221.2,,8.0,44.0
+KW,Kuwait,Kuwait City,29.366666666666667,47.966667,9.99,0,0,Asia,Western Asia,1,4853420.0,165384407267.0,34075.85,0.831,-7.0,46.0
+LA,Laos,Vientiane,17.966666666666665,102.6,339.99,1,0,Asia,South-Eastern Asia,0,7664993.0,15843155731.0,2066.95,0.607,-7.0,33.0
+LB,Lebanon,Beirut,33.86666666666667,35.5,9.99,0,0,Asia,Western Asia,1,5773493.0,20078620356.0,3477.72,0.723,6.0,22.0
+LR,Liberia,Monrovia,6.3,-10.8,9.96,0,0,Africa,Western Africa,1,5493031.0,4390000000.0,799.19,0.481,7.0,27.0
+LY,Libya,Tripoli,32.88333333333333,13.166667,9.99,0,0,Africa,Northern Africa,1,7305659.0,45096462972.0,6172.81,0.718,0.0,13.0
+LC,Saint Lucia,Castries,14.0,-61.0,9.97,0,1,North America,Caribbean,1,179285.0,2430166666.0,13554.77,0.715,,59.0
+LI,Liechtenstein,Vaduz,47.13333333333333,9.516667,293.4,1,0,Europe,Western Europe,0,39850.0,8287748667.0,207973.62,0.935,,
+LK,Sri Lanka,Colombo,6.916666666666667,79.833333,0.0,0,1,Asia,Southern Asia,1,22037000.0,83716142582.0,3798.89,0.78,6.0,32.0
+LS,Lesotho,Maseru,-29.316666666666663,27.483333,328.65,1,0,Africa,Southern Africa,0,2311472.0,2117962430.0,916.28,0.514,8.0,37.0
+LT,Lithuania,Vilnius,54.68333333333333,25.316667,269.28,0,0,Europe,Northern Europe,0,2871585.0,79789877416.0,27786.01,0.879,10.0,63.0
+LU,Luxembourg,Luxembourg,49.6,6.116667,249.09,1,0,Europe,Western Europe,0,666430.0,87574021091.0,131407.68,0.935,10.0,81.0
+LV,Latvia,Riga,56.95,24.1,20.06,0,0,Europe,Northern Europe,1,1877445.0,42572151720.0,22675.58,0.879,8.0,59.0
+MO,Macau,,0.0,0.0,,0,0,Asia,Eastern Asia,0,678800.0,45803067940.0,67476.53,,,
+MF,Saint Martin,Marigot,18.0731,-63.0822,9.97,0,1,Europe,Caribbean,1,27515.0,,,,,
+MA,Morocco,Rabat,34.016666666666666,-6.816667,9.99,0,0,Africa,Northern Africa,1,37712505.0,144417103249.0,3771.45,0.698,-4.0,37.0
+MC,Monaco,Monaco,43.73333333333333,7.416667,0.0,0,0,Europe,Western Europe,1,38956.0,9995350547.0,256580.52,,,
+MD,Moldova,Chișinău,47.0,28.85,160.57,1,0,Europe,Eastern Europe,0,2457783.0,16711906746.0,6799.59,0.763,9.0,43.0
+MG,Madagascar,Antananarivo,-18.916666666666668,47.516667,160.3,0,0,Africa,Eastern Africa,0,31195932.0,15869945477.0,508.72,0.501,6.0,26.0
+MV,Maldives,Malé,4.166666666666667,73.5,0.0,0,1,Asia,Southern Asia,1,525994.0,6590894301.0,12530.36,0.762,,38.0
+MX,Mexico,Mexico City,19.433333333333334,-99.133333,249.65,0,0,North America,Central America,0,129739759.0,1793798859343.0,13826.13,0.781,8.0,26.0
+MH,Marshall Islands,Majuro,7.1,171.383333,9.96,0,1,Oceania,Micronesia,1,38827.0,259300000.0,6678.34,0.639,,
+MK,North Macedonia,Skopje,,,,1,0,Europe,Southern Europe,0,1827816.0,15763604287.0,8624.28,0.77,9.0,40.0
+ML,Mali,Bamako,12.65,-8.0,693.68,1,0,Africa,Western Africa,0,23769127.0,24621545564.0,1035.86,0.41,5.0,27.0
+MT,Malta,Valletta,35.88333333333333,14.5,10.0,0,1,Europe,Southern Europe,1,552747.0,22210718401.0,40182.43,0.918,,46.0
+MM,Myanmar,Naypyidaw,16.8,96.15,10.0,0,0,Asia,South-Eastern Asia,1,54133798.0,66757619000.0,1233.2,0.585,8.0,16.0
+ME,Montenegro,Podgorica,42.43333333333333,19.266667,40.06,0,0,Europe,Southern Europe,0,623529.0,7530593375.0,12077.37,0.844,9.0,46.0
+MN,Mongolia,Ulan Bator,47.91666666666666,106.916667,1314.01,1,0,Asia,Eastern Asia,0,3481145.0,20325121393.0,5838.63,0.739,10.0,33.0
+MP,Northern Mariana Islands,Saipan,15.2,145.75,9.97,0,1,Oceania,Micronesia,1,45143.0,,,,,
+MZ,Mozambique,Maputo,-25.95,32.583333,10.01,0,0,Africa,Eastern Africa,1,33635160.0,20954220983.0,622.99,0.446,5.0,25.0
+MR,Mauritania,Nouakchott,18.066666666666663,-15.966667,10.0,0,0,Africa,Western Africa,1,5022441.0,10651709314.0,2120.82,0.556,-2.0,30.0
+MS,Montserrat,Plymouth,16.7,-62.216667,0.0,0,1,North America,Caribbean,1,,,,,,
+MQ,Martinique,Fort-de-France,,,,0,1,North America,Caribbean,0,,,,,,
+MU,Mauritius,Port Louis,-20.15,57.483333,0.0,0,1,Africa,Eastern Africa,1,1261041.0,14101195732.0,11182.19,0.802,10.0,51.0
+MW,Malawi,Lilongwe,-13.966666666666669,33.783333,567.49,1,0,Africa,Eastern Africa,0,21104482.0,12712150082.0,602.34,0.512,6.0,34.0
+MY,Malaysia,Kuala Lumpur,3.1666666666666665,101.7,50.14,0,0,Asia,South-Eastern Asia,1,35126298.0,399705137434.0,11379.09,0.807,7.0,50.0
+YT,Mayotte,Mamoudzou,,,,0,1,Africa,Eastern Africa,0,,,,,,
+,Namibia,Windhoek,-22.566666666666663,17.083333,270.55,0,0,,,0,,,,,6.0,49.0
+NC,New Caledonia,Nouméa,-22.266666666666666,166.45,9.98,0,1,Oceania,Melanesia,1,289870.0,,,,,
+NE,Niger,Niamey,13.516666666666667,2.116667,797.18,1,0,Africa,Western Africa,0,26159867.0,16698786973.0,638.34,0.4,5.0,34.0
+NF,Norfolk Island,Kingston,-29.05,167.966667,0.0,0,1,Oceania,Australia and New Zealand,1,,,,,,
+NG,Nigeria,Abuja,9.083333333333334,7.533333,450.27,0,0,Africa,Western Africa,0,227882945.0,363846332834.0,1596.64,0.535,7.0,26.0
+NI,Nicaragua,Managua,12.133333333333333,-86.25,49.91,0,0,North America,Central America,1,6823613.0,17805842283.0,2609.44,0.667,6.0,14.0
+NU,Niue,Alofi,-19.016666666666666,-169.916667,9.97,0,1,Oceania,Polynesia,1,,,,,,
+NL,Netherlands,Amsterdam,52.35,4.916667,10.05,0,0,Europe,Western Europe,1,17877117.0,1154361305398.0,64572.01,0.941,10.0,78.0
+NO,Norway,Oslo,59.91666666666666,10.75,10.04,0,0,Europe,Northern Europe,1,5519594.0,482949731776.0,87497.33,0.966,10.0,81.0
+NP,Nepal,Kathmandu,27.716666666666665,85.316667,671.89,1,0,Asia,Southern Asia,0,29694614.0,41047772331.0,1382.33,0.602,7.0,34.0
+NR,Nauru,Yaren,-0.5477,166.920867,9.96,0,1,Oceania,Micronesia,1,11875.0,151455967.0,12754.19,,,
+NZ,New Zealand,Wellington,-41.3,174.783333,10.01,0,1,Oceania,Australia and New Zealand,1,5245000.0,255194972673.0,48654.9,0.937,10.0,83.0
+OM,Oman,Muscat,23.616666666666667,58.583333,0.0,0,0,Asia,Western Asia,1,5049269.0,105895708712.0,20972.48,0.816,-8.0,55.0
+PK,Pakistan,Islamabad,33.68333333333333,73.05,1105.32,0,0,Asia,Southern Asia,0,247504495.0,337885531778.0,1365.17,0.544,7.0,27.0
+PA,Panama,Panama City,8.966666666666667,-79.533333,9.96,0,0,North America,Central America,1,4458759.0,83318176900.0,18686.41,0.82,9.0,33.0
+PN,Pitcairn Islands,Adamstown,-25.066666666666663,-130.083333,0.0,0,1,Oceania,Polynesia,1,,,,,,
+PE,Peru,Lima,-12.05,-77.05,10.0,0,0,South America,South America,1,33845617.0,266958720837.0,7887.54,0.762,9.0,31.0
+PH,Philippines,Manila,14.6,120.966667,9.97,0,1,Asia,South-Eastern Asia,1,114891199.0,437055627244.0,3804.08,0.71,8.0,33.0
+PW,Palau,Ngerulmud,7.483333333333333,134.633333,9.96,0,1,Oceania,Micronesia,1,17727.0,281849100.0,15899.42,0.7,,
+PG,Papua New Guinea,Port Moresby,-9.45,147.183333,9.96,0,1,Oceania,Melanesia,1,10389635.0,30816367066.0,2966.07,0.558,5.0,31.0
+PL,Poland,Warsaw,52.25,21.0,249.7,0,0,Europe,Eastern Europe,0,36687353.0,812451128978.0,22145.26,0.881,10.0,53.0
+PR,Puerto Rico,San Juan,18.466666666666665,-66.116667,0.0,0,1,North America,Caribbean,1,3203792.0,118375000000.0,36948.4,,,
+KP,North Korea,Pyongyang,39.016666666666666,125.75,50.06,0,0,Asia,Eastern Asia,1,26418204.0,,,,-10.0,15.0
+PT,Portugal,Lisbon,38.71666666666667,-9.133333,10.02,0,0,Europe,Southern Europe,1,10578174.0,289696962620.0,27386.29,0.874,10.0,57.0
+PY,Paraguay,Asunción,-25.266666666666666,-57.666667,830.56,1,0,South America,South America,0,6844146.0,43118053174.0,6299.99,0.717,9.0,24.0
+PS,Palestine,Ramallah,31.766666666666666,35.233333,60.04,0,0,Asia,Western Asia,0,5165775.0,17847900000.0,3455.03,0.715,,
+PF,French Polynesia,Papeetē,-17.533333333333335,-149.566667,9.97,0,1,Oceania,Polynesia,1,281118.0,6402221222.0,22774.14,,,
+QA,Qatar,Doha,25.28333333333333,51.533333,10.01,0,0,Asia,Western Asia,1,2656032.0,213002809340.0,80195.87,0.855,-10.0,59.0
+RE,Réunion,Saint-Denis,,,,0,1,Africa,Eastern Africa,0,,,,,,
+RO,Romania,Bucharest,44.43333333333333,26.1,201.83,0,0,Europe,Eastern Europe,0,19059479.0,350775856415.0,18404.27,0.827,9.0,46.0
+RU,Russia,Moscow,55.75,37.6,644.19,0,0,Europe,Eastern Europe,0,143826130.0,2071505725030.0,14159.39,0.821,4.0,22.0
+RW,Rwanda,Kigali,-1.95,30.05,1061.1,1,0,Africa,Eastern Africa,0,13954471.0,14331722700.0,1027.03,0.534,-3.0,57.0
+SA,Saudi Arabia,Riyadh,24.65,46.7,369.18,0,0,Asia,Western Asia,0,33702731.0,1218584533333.0,36156.85,0.875,-10.0,59.0
+SD,Sudan,Khartoum,15.6,32.533333,637.04,0,0,Africa,Northern Africa,0,50042791.0,39898289820.0,797.28,0.516,-4.0,15.0
+SN,Senegal,Dakar,14.733333333333333,-17.633333,0.0,0,0,Africa,Western Africa,1,18077573.0,30696331295.0,1698.03,0.511,7.0,45.0
+SG,Singapore,Singapore,1.2833333333333332,103.85,9.96,0,1,Asia,South-Eastern Asia,1,5917648.0,505439514078.0,85412.23,0.939,-2.0,84.0
+GS,South Georgia,King Edward Point,,,,0,1,South America,South America,0,,,,,7.0,53.0
+SJ,Svalbard and Jan Mayen,Longyearbyen,,,,0,1,Europe,Northern Europe,0,,,,,,
+SB,Solomon Islands,Honiara,-9.433333333333334,159.95,9.96,0,1,Oceania,Melanesia,1,800005.0,1660896530.0,2076.11,0.564,8.0,43.0
+SL,Sierra Leone,Freetown,8.483333333333333,-13.233333,9.96,0,0,Africa,Western Africa,1,8460512.0,6411787856.0,757.85,0.477,7.0,33.0
+SV,El Salvador,San Salvador,13.7,-89.2,29.9,0,0,North America,Central America,0,6309624.0,33853940000.0,5365.44,0.675,8.0,30.0
+SM,San Marino,City of San Marino,43.93333333333333,12.416667,30.03,1,0,Europe,Southern Europe,0,33860.0,,,,,
+SO,Somalia,Mogadishu,2.066666666666667,45.333333,9.96,0,0,Africa,Eastern Africa,1,18358615.0,10968517089.0,597.46,0.38,5.0,9.0
+PM,Saint Pierre and Miquelon,Saint-Pierre,46.766666666666666,-56.183333,10.01,0,1,North America,Northern America,1,,,,,,
+RS,Serbia,Belgrade,44.833333333333336,20.5,311.96,1,0,Europe,Southern Europe,0,6623183.0,81342660752.0,12281.51,0.805,8.0,35.0
+SS,South Sudan,Juba,4.85,31.616667,1271.87,1,0,Africa,Eastern Africa,0,11483374.0,,,0.385,0.0,8.0
+ST,São Tomé and Príncipe,São Tomé,,,,0,1,Africa,Middle Africa,0,230871.0,678976264.0,2940.93,0.618,,45.0
+SR,Suriname,Paramaribo,5.833333333333333,-55.166667,9.96,0,0,South America,South America,1,628886.0,3455146280.0,5494.07,0.73,5.0,40.0
+SK,Slovakia,Bratislava,48.15,17.116667,383.14,1,0,Europe,Eastern Europe,0,5426740.0,133896931490.0,24673.55,0.855,10.0,49.0
+SI,Slovenia,Ljubljana,46.05,14.516667,80.49,0,0,Europe,Southern Europe,0,2120461.0,69148468417.0,32610.11,0.918,10.0,60.0
+SE,Sweden,Stockholm,59.333333333333336,18.05,10.04,0,0,Europe,Northern Europe,1,10536632.0,585489968189.0,55567.09,0.947,10.0,80.0
+SZ,Eswatini,Lobamba,,,,1,0,Africa,Southern Africa,0,1230506.0,4604172127.0,3741.69,0.597,-7.0,27.0
+SX,Sint Maarten,Philipsburg,18.016666666666666,-63.033333,9.97,0,1,North America,Caribbean,1,42749.0,1627776949.0,38077.54,,,
+SC,Seychelles,Victoria,-4.616666666666667,55.45,0.0,0,1,Africa,Eastern Africa,1,119773.0,2187379754.0,18262.71,0.785,,72.0
+SY,Syria,Damascus,33.5,36.3,89.99,0,0,Asia,Western Asia,0,23594623.0,19993439949.0,847.37,0.577,-9.0,12.0
+TC,Turks and Caicos Islands,Cockburn Town,21.466666666666665,-71.133333,9.98,0,1,North America,Caribbean,1,46198.0,1638653000.0,35470.22,,,
+TD,Chad,N'Djamena,12.1,15.033333,1082.0,1,0,Africa,Middle Africa,0,19319064.0,19107685020.0,989.06,0.394,-1.0,21.0
+TG,Togo,Lomé,6.116666666666666,1.216667,9.96,0,0,Africa,Western Africa,1,9304337.0,9171261837.0,985.7,0.539,-2.0,32.0
+TH,Thailand,Bangkok,13.75,100.516667,29.9,0,0,Asia,South-Eastern Asia,1,71702435.0,515906283940.0,7195.1,0.803,-3.0,34.0
+TJ,Tajikistan,Dushanbe,38.55,68.766667,1470.79,1,0,Asia,Central Asia,0,10389799.0,12244169292.0,1178.48,0.668,-3.0,19.0
+TK,Tokelau,Fakaofo,-9.166667,-171.833333,0.0,0,1,Oceania,Polynesia,1,,,,,,
+TM,Turkmenistan,Ashgabat,37.95,58.383333,1154.39,1,0,Asia,Central Asia,0,7364438.0,60628857142.0,8232.65,0.756,-8.0,17.0
+TL,Timor-Leste,Dili,-8.583333333333334,125.6,9.96,0,1,Asia,South-Eastern Asia,1,1384286.0,2079916909.0,1502.52,0.607,8.0,44.0
+TO,Tonga,Nuku'alofa,-21.133333333333333,-175.2,0.0,0,1,Oceania,Polynesia,1,104597.0,508735107.0,4863.76,0.715,,
+TT,Trinidad and Tobago,Port of Spain,10.65,-61.516667,9.97,0,1,North America,Caribbean,1,1367510.0,25489373405.0,18639.26,0.847,9.0,41.0
+TN,Tunisia,Tunis,36.8,10.183333,10.04,0,0,Africa,Northern Africa,1,12200431.0,48196281783.0,3950.38,0.732,7.0,39.0
+TR,Türkiye,Ankara,,,,0,0,Asia,Western Asia,0,85325965.0,1118252958513.0,13105.66,0.855,-4.0,34.0
+TV,Tuvalu,Funafuti,-8.516666666666667,179.216667,0.0,0,1,Oceania,Polynesia,1,9816.0,62280311.0,6344.78,,,
+TW,Taiwan,Taipei,25.03333333333333,121.516667,29.94,0,1,Asia,Eastern Asia,0,,,,0.926,10.0,67.0
+TZ,Tanzania,Dodoma,-6.8,39.283333,9.96,0,0,Africa,Eastern Africa,1,66617606.0,79062403836.0,1224.49,0.529,3.0,41.0
+UG,Uganda,Kampala,0.3166666666666666,32.55,920.84,1,0,Africa,Eastern Africa,0,48656601.0,48768955859.0,1002.31,0.55,-1.0,26.0
+UA,Ukraine,Kyiv,50.43333333333333,30.516667,411.81,0,0,Europe,Eastern Europe,0,37732836.0,181221517868.0,5139.6,0.734,4.0,35.0
+UM,United States Minor Outlying Islands,,,,,0,0,North America,Micronesia,0,,,,,8.0,65.0
+UY,Uruguay,Montevideo,-34.85,-56.166667,10.02,0,0,South America,South America,1,3388081.0,77991666837.0,23019.42,0.83,10.0,76.0
+US,United States,Washington D.C.,38.883333,-77.0,50.09,0,0,North America,Northern America,0,336806231.0,27720709000000.0,82304.62,0.927,8.0,65.0
+UZ,Uzbekistan,Tashkent,41.31666666666667,69.25,1772.03,1,0,Asia,Central Asia,0,35652307.0,102641879248.0,2878.97,0.727,-9.0,32.0
+VA,Vatican City,Vatican City,41.9,12.45,30.04,1,0,Europe,Southern Europe,0,,,,,,
+VC,Saint Vincent and the Grenadines,Kingstown,13.133333333333333,-61.216667,10.0,0,1,North America,Caribbean,1,101323.0,1072237037.0,10582.37,0.738,,63.0
+VE,Venezuela,Caracas,10.483333333333333,-66.866667,19.93,0,0,South America,South America,1,28300854.0,,,0.699,-3.0,10.0
+VG,British Virgin Islands,Road Town,18.416666666666668,-64.616667,9.97,0,1,North America,Caribbean,1,38985.0,,,,,
+VI,United States Virgin Islands,Charlotte Amalie,,,,0,1,North America,Caribbean,0,104917.0,,,,8.0,65.0
+VN,Vietnam,Hanoi,21.03333333333333,105.85,100.23,0,0,Asia,South-Eastern Asia,0,100352192.0,433857681378.0,4323.35,0.726,-7.0,40.0
+VU,Vanuatu,Port Vila,-17.733333333333334,168.316667,9.97,0,1,Oceania,Melanesia,1,320409.0,1126313359.0,3515.24,0.607,,50.0
+WF,Wallis and Futuna,Mata-Utu,-13.95,-171.933333,9.97,0,1,Oceania,Polynesia,1,,,,,,
+WS,Samoa,Apia,-13.816666666666666,-171.766667,0.0,0,1,Oceania,Polynesia,1,216663.0,938189443.0,4330.18,0.707,,
+YE,Yemen,Sana'a,15.35,44.2,150.47,0,0,Asia,Western Asia,0,39390799.0,,,0.424,0.0,13.0
+ZA,South Africa,"Pretoria,Bloemfontein,Cape Town",-25.7,28.216667,450.77,0,0,Africa,Southern Africa,0,63212384.0,380699271816.0,6022.54,0.717,,41.0
+ZM,Zambia,Lusaka,-15.416666666666666,28.283333,834.48,1,0,Africa,Eastern Africa,0,20723965.0,27577956471.0,1330.73,0.56,6.0,39.0
+ZW,Zimbabwe,Harare,-17.816666666666666,31.033333,438.92,1,0,Africa,Eastern Africa,0,16340822.0,35231369343.0,2156.03,0.55,4.0,21.0

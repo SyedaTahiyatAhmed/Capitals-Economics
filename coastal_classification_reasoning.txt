@@ -1,0 +1,1526 @@
+================================================================================
+COASTAL CAPITAL CLASSIFICATION REASONING
+================================================================================
+
+Classification Criteria:
+- Distance from coastline (primary factor)
+- Presence of international seaport
+- Island nation status
+- Landlocked country status
+- Geographic context and water access
+
+Thresholds:
+- 0-15km: Generally coastal
+- 15-50km: Coastal only if major port facilities
+- 50-150km: Rarely coastal (only with significant port infrastructure)
+- 150km+: Non-coastal
+
+================================================================================
+
+Country: Aruba
+Capital: Oranjestad
+Classification: COASTAL
+Reasoning: Oranjestad is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Afghanistan
+Capital: Kabul
+Classification: NON-COASTAL
+Reasoning: Kabul is in landlocked Afghanistan. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Angola
+Capital: Luanda
+Classification: COASTAL
+Reasoning: Luanda is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Anguilla
+Capital: The Valley
+Classification: COASTAL
+Reasoning: The Valley is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Åland Islands
+Capital: Mariehamn
+Classification: NON-COASTAL
+Reasoning: Missing data for Åland Islands. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Albania
+Capital: Tirana
+Classification: NON-COASTAL
+Reasoning: Tirana is 30.1km from coast. Too far inland to be considered coastal.
+--------------------------------------------------------------------------------
+
+Country: Andorra
+Capital: Andorra la Vella
+Classification: NON-COASTAL
+Reasoning: Andorra la Vella is in landlocked Andorra. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: United Arab Emirates
+Capital: Abu Dhabi
+Classification: COASTAL
+Reasoning: Abu Dhabi is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Argentina
+Capital: Buenos Aires
+Classification: COASTAL
+Reasoning: Buenos Aires is 30.1km from coast but has major port facilities with ocean access. Functionally coastal.
+--------------------------------------------------------------------------------
+
+Country: Armenia
+Capital: Yerevan
+Classification: NON-COASTAL
+Reasoning: Yerevan is in landlocked Armenia. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: American Samoa
+Capital: Pago Pago
+Classification: COASTAL
+Reasoning: Pago Pago is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Antarctica
+Capital: 
+Classification: NON-COASTAL
+Reasoning: Missing data for Antarctica. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: French Southern and Antarctic Lands
+Capital: Port-aux-Français
+Classification: COASTAL
+Reasoning: Port-aux-Français is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Antigua and Barbuda
+Capital: Saint John's
+Classification: COASTAL
+Reasoning: Saint John's is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Australia
+Capital: Canberra
+Classification: NON-COASTAL
+Reasoning: Canberra is 120.0km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Austria
+Capital: Vienna
+Classification: NON-COASTAL
+Reasoning: Vienna is in landlocked Austria. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Azerbaijan
+Capital: Baku
+Classification: NON-COASTAL
+Reasoning: Baku is in landlocked Azerbaijan. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Burundi
+Capital: Gitega
+Classification: NON-COASTAL
+Reasoning: Gitega is in landlocked Burundi. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Belgium
+Capital: Brussels
+Classification: NON-COASTAL
+Reasoning: Brussels is 70.1km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Benin
+Capital: Porto-Novo
+Classification: COASTAL
+Reasoning: Porto-Novo is 19.9km from coast but has major port facilities with ocean access. Functionally coastal.
+--------------------------------------------------------------------------------
+
+Country: Burkina Faso
+Capital: Ouagadougou
+Classification: NON-COASTAL
+Reasoning: Ouagadougou is in landlocked Burkina Faso. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Bangladesh
+Capital: Dhaka
+Classification: COASTAL
+Reasoning: Dhaka is 99.8km from coast but maintains significant port infrastructure with ocean access via waterways.
+--------------------------------------------------------------------------------
+
+Country: Bulgaria
+Capital: Sofia
+Classification: NON-COASTAL
+Reasoning: Sofia is 220.2km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Bahrain
+Capital: Manama
+Classification: COASTAL
+Reasoning: Manama is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Bahamas
+Capital: Nassau
+Classification: COASTAL
+Reasoning: Nassau is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Bosnia and Herzegovina
+Capital: Sarajevo
+Classification: NON-COASTAL
+Reasoning: Sarajevo is 130.3km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Saint Barthélemy
+Capital: Gustavia
+Classification: NON-COASTAL
+Reasoning: Missing data for Saint Barthélemy. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Saint Helena, Ascension and Tristan da Cunha
+Capital: Jamestown
+Classification: NON-COASTAL
+Reasoning: Missing data for Saint Helena, Ascension and Tristan da Cunha. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Belarus
+Capital: Minsk
+Classification: NON-COASTAL
+Reasoning: Minsk is in landlocked Belarus. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Belize
+Capital: Belmopan
+Classification: COASTAL
+Reasoning: Belmopan is 50.2km from coast but maintains significant port infrastructure with ocean access via waterways.
+--------------------------------------------------------------------------------
+
+Country: Bermuda
+Capital: Hamilton
+Classification: COASTAL
+Reasoning: Hamilton is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Bolivia
+Capital: Sucre
+Classification: NON-COASTAL
+Reasoning: Sucre is in landlocked Bolivia. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Caribbean Netherlands
+Capital: Kralendijk,Oranjestad,The Bottom
+Classification: NON-COASTAL
+Reasoning: Missing data for Caribbean Netherlands. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Brazil
+Capital: Brasília
+Classification: NON-COASTAL
+Reasoning: Brasília is 875.5km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Barbados
+Capital: Bridgetown
+Classification: COASTAL
+Reasoning: Bridgetown is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Brunei
+Capital: Bandar Seri Begawan
+Classification: NON-COASTAL
+Reasoning: Missing data for Brunei. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Bhutan
+Capital: Thimphu
+Classification: NON-COASTAL
+Reasoning: Thimphu is in landlocked Bhutan. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Bouvet Island
+Capital: 
+Classification: NON-COASTAL
+Reasoning: Missing data for Bouvet Island. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Botswana
+Capital: Gaborone
+Classification: NON-COASTAL
+Reasoning: Gaborone is in landlocked Botswana. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Central African Republic
+Capital: Bangui
+Classification: NON-COASTAL
+Reasoning: Bangui is in landlocked Central African Republic. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Canada
+Capital: Ottawa
+Classification: NON-COASTAL
+Reasoning: Ottawa is 387.4km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Cocos (Keeling) Islands
+Capital: West Island
+Classification: NON-COASTAL
+Reasoning: Missing data for Cocos (Keeling) Islands. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Switzerland
+Capital: Bern
+Classification: NON-COASTAL
+Reasoning: Bern is in landlocked Switzerland. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Chile
+Capital: Santiago
+Classification: NON-COASTAL
+Reasoning: Santiago is 90.3km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: China
+Capital: Beijing
+Classification: NON-COASTAL
+Reasoning: Beijing is 151.0km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Ivory Coast
+Capital: Yamoussoukro
+Classification: NON-COASTAL
+Reasoning: Missing data for Ivory Coast. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Cameroon
+Capital: Yaoundé
+Classification: NON-COASTAL
+Reasoning: Yaoundé is 200.3km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: DR Congo
+Capital: Kinshasa
+Classification: NON-COASTAL
+Reasoning: Missing data for DR Congo. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Congo
+Capital: Brazzaville
+Classification: NON-COASTAL
+Reasoning: Missing data for Congo. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Cook Islands
+Capital: Avarua
+Classification: COASTAL
+Reasoning: Avarua is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Colombia
+Capital: Bogotá
+Classification: NON-COASTAL
+Reasoning: Bogotá is 341.0km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Comoros
+Capital: Moroni
+Classification: COASTAL
+Reasoning: Moroni is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Cape Verde
+Capital: Praia
+Classification: COASTAL
+Reasoning: Praia is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Costa Rica
+Capital: San José
+Classification: NON-COASTAL
+Reasoning: San José is 59.8km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Cuba
+Capital: Havana
+Classification: COASTAL
+Reasoning: Havana is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Curaçao
+Capital: Willemstad
+Classification: COASTAL
+Reasoning: Willemstad is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Christmas Island
+Capital: Flying Fish Cove
+Classification: COASTAL
+Reasoning: Flying Fish Cove is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Cayman Islands
+Capital: George Town
+Classification: COASTAL
+Reasoning: George Town is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Cyprus
+Capital: Nicosia
+Classification: NON-COASTAL
+Reasoning: Nicosia is on an island but 20.0km from coast, indicating it's inland on a large island.
+--------------------------------------------------------------------------------
+
+Country: Czechia
+Capital: Prague
+Classification: NON-COASTAL
+Reasoning: Missing data for Czechia. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Germany
+Capital: Berlin
+Classification: NON-COASTAL
+Reasoning: Berlin is 150.0km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Djibouti
+Capital: Djibouti
+Classification: COASTAL
+Reasoning: Djibouti is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Dominica
+Capital: Roseau
+Classification: COASTAL
+Reasoning: Roseau is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Denmark
+Capital: Copenhagen
+Classification: COASTAL
+Reasoning: Copenhagen is 0.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Dominican Republic
+Capital: Santo Domingo
+Classification: COASTAL
+Reasoning: Santo Domingo is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Algeria
+Capital: Algiers
+Classification: COASTAL
+Reasoning: Algiers is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Ecuador
+Capital: Quito
+Classification: NON-COASTAL
+Reasoning: Quito is 169.5km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Egypt
+Capital: Cairo
+Classification: COASTAL
+Reasoning: Cairo is 120.5km from coast but maintains significant port infrastructure with ocean access via waterways.
+--------------------------------------------------------------------------------
+
+Country: Eritrea
+Capital: Asmara
+Classification: NON-COASTAL
+Reasoning: Asmara is 70.0km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Western Sahara
+Capital: El Aaiún
+Classification: NON-COASTAL
+Reasoning: El Aaiún is 20.0km from coast. Too far inland to be considered coastal.
+--------------------------------------------------------------------------------
+
+Country: Spain
+Capital: Madrid
+Classification: NON-COASTAL
+Reasoning: Madrid is 312.5km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Estonia
+Capital: Tallinn
+Classification: COASTAL
+Reasoning: Tallinn is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Ethiopia
+Capital: Addis Ababa
+Classification: NON-COASTAL
+Reasoning: Addis Ababa is in landlocked Ethiopia. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Finland
+Capital: Helsinki
+Classification: COASTAL
+Reasoning: Helsinki is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Fiji
+Capital: Suva
+Classification: COASTAL
+Reasoning: Suva is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Falkland Islands
+Capital: Stanley
+Classification: COASTAL
+Reasoning: Stanley is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: France
+Capital: Paris
+Classification: NON-COASTAL
+Reasoning: Paris is 149.8km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Faroe Islands
+Capital: Tórshavn
+Classification: COASTAL
+Reasoning: Tórshavn is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Micronesia
+Capital: Palikir
+Classification: NON-COASTAL
+Reasoning: Missing data for Micronesia. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Gabon
+Capital: Libreville
+Classification: COASTAL
+Reasoning: Libreville is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: United Kingdom
+Capital: London
+Classification: NON-COASTAL
+Reasoning: London is on an island but 60.3km from coast, indicating it's inland on a large island.
+--------------------------------------------------------------------------------
+
+Country: Georgia
+Capital: Tbilisi
+Classification: NON-COASTAL
+Reasoning: Tbilisi is 260.4km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Guernsey
+Capital: St. Peter Port
+Classification: COASTAL
+Reasoning: St. Peter Port is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Ghana
+Capital: Accra
+Classification: COASTAL
+Reasoning: Accra is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Gibraltar
+Capital: Gibraltar
+Classification: COASTAL
+Reasoning: Gibraltar is only 10.0km from the ocean. Considered coastal due to proximity.
+--------------------------------------------------------------------------------
+
+Country: Guinea
+Capital: Conakry
+Classification: COASTAL
+Reasoning: Conakry is 0.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Guadeloupe
+Capital: Basse-Terre
+Classification: NON-COASTAL
+Reasoning: Missing data for Guadeloupe. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Gambia
+Capital: Banjul
+Classification: NON-COASTAL
+Reasoning: Missing data for Gambia. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Guinea-Bissau
+Capital: Bissau
+Classification: COASTAL
+Reasoning: Bissau is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Equatorial Guinea
+Capital: Malabo
+Classification: COASTAL
+Reasoning: Malabo is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Greece
+Capital: Athens
+Classification: COASTAL
+Reasoning: Athens is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Grenada
+Capital: St. George's
+Classification: COASTAL
+Reasoning: St. George's is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Greenland
+Capital: Nuuk
+Classification: COASTAL
+Reasoning: Nuuk is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Guatemala
+Capital: Guatemala City
+Classification: NON-COASTAL
+Reasoning: Guatemala City is 79.7km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: French Guiana
+Capital: Cayenne
+Classification: NON-COASTAL
+Reasoning: Missing data for French Guiana. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Guam
+Capital: Hagåtña
+Classification: COASTAL
+Reasoning: Hagåtña is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Guyana
+Capital: Georgetown
+Classification: COASTAL
+Reasoning: Georgetown is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Hong Kong
+Capital: City of Victoria
+Classification: NON-COASTAL
+Reasoning: Missing data for Hong Kong. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Heard Island and McDonald Islands
+Capital: 
+Classification: NON-COASTAL
+Reasoning: Missing data for Heard Island and McDonald Islands. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Honduras
+Capital: Tegucigalpa
+Classification: NON-COASTAL
+Reasoning: Tegucigalpa is 79.8km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Croatia
+Capital: Zagreb
+Classification: NON-COASTAL
+Reasoning: Zagreb is 120.8km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Haiti
+Capital: Port-au-Prince
+Classification: COASTAL
+Reasoning: Port-au-Prince is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Hungary
+Capital: Budapest
+Classification: NON-COASTAL
+Reasoning: Budapest is in landlocked Hungary. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Indonesia
+Capital: Jakarta
+Classification: COASTAL
+Reasoning: Jakarta is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Isle of Man
+Capital: Douglas
+Classification: COASTAL
+Reasoning: Douglas is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: India
+Capital: New Delhi
+Classification: NON-COASTAL
+Reasoning: New Delhi is 846.5km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: British Indian Ocean Territory
+Capital: Diego Garcia
+Classification: COASTAL
+Reasoning: Diego Garcia is only 0.0km from the ocean. Considered coastal due to proximity.
+--------------------------------------------------------------------------------
+
+Country: Ireland
+Capital: Dublin
+Classification: COASTAL
+Reasoning: Dublin is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Iran
+Capital: Tehran
+Classification: NON-COASTAL
+Reasoning: Tehran is 621.9km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Iraq
+Capital: Baghdad
+Classification: NON-COASTAL
+Reasoning: Baghdad is 504.8km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Iceland
+Capital: Reykjavik
+Classification: COASTAL
+Reasoning: Reykjavik is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Israel
+Capital: Jerusalem
+Classification: NON-COASTAL
+Reasoning: Jerusalem is 60.0km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Italy
+Capital: Rome
+Classification: NON-COASTAL
+Reasoning: Rome is 30.0km from coast. Too far inland to be considered coastal.
+--------------------------------------------------------------------------------
+
+Country: Jamaica
+Capital: Kingston
+Classification: COASTAL
+Reasoning: Kingston is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Jersey
+Capital: Saint Helier
+Classification: COASTAL
+Reasoning: Saint Helier is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Jordan
+Capital: Amman
+Classification: NON-COASTAL
+Reasoning: Amman is 110.2km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Japan
+Capital: Tokyo
+Classification: COASTAL
+Reasoning: Tokyo is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Kazakhstan
+Capital: Astana
+Classification: NON-COASTAL
+Reasoning: Astana is in landlocked Kazakhstan. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Kenya
+Capital: Nairobi
+Classification: NON-COASTAL
+Reasoning: Nairobi is 410.6km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Kyrgyzstan
+Capital: Bishkek
+Classification: NON-COASTAL
+Reasoning: Missing data for Kyrgyzstan. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Cambodia
+Capital: Phnom Penh
+Classification: COASTAL
+Reasoning: Phnom Penh is 139.7km from coast but maintains significant port infrastructure with ocean access via waterways.
+--------------------------------------------------------------------------------
+
+Country: Kiribati
+Capital: South Tarawa
+Classification: COASTAL
+Reasoning: South Tarawa is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Saint Kitts and Nevis
+Capital: Basseterre
+Classification: COASTAL
+Reasoning: Basseterre is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: South Korea
+Capital: Seoul
+Classification: COASTAL
+Reasoning: Seoul is 30.1km from coast but has major port facilities with ocean access. Functionally coastal.
+--------------------------------------------------------------------------------
+
+Country: Kosovo
+Capital: Pristina
+Classification: NON-COASTAL
+Reasoning: Pristina is in landlocked Kosovo. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Kuwait
+Capital: Kuwait City
+Classification: COASTAL
+Reasoning: Kuwait City is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Laos
+Capital: Vientiane
+Classification: NON-COASTAL
+Reasoning: Vientiane is in landlocked Laos. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Lebanon
+Capital: Beirut
+Classification: COASTAL
+Reasoning: Beirut is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Liberia
+Capital: Monrovia
+Classification: COASTAL
+Reasoning: Monrovia is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Libya
+Capital: Tripoli
+Classification: COASTAL
+Reasoning: Tripoli is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Saint Lucia
+Capital: Castries
+Classification: COASTAL
+Reasoning: Castries is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Liechtenstein
+Capital: Vaduz
+Classification: NON-COASTAL
+Reasoning: Vaduz is in landlocked Liechtenstein. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Sri Lanka
+Capital: Colombo
+Classification: COASTAL
+Reasoning: Colombo is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Lesotho
+Capital: Maseru
+Classification: NON-COASTAL
+Reasoning: Maseru is in landlocked Lesotho. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Lithuania
+Capital: Vilnius
+Classification: NON-COASTAL
+Reasoning: Vilnius is 269.3km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Luxembourg
+Capital: Luxembourg
+Classification: NON-COASTAL
+Reasoning: Luxembourg is in landlocked Luxembourg. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Latvia
+Capital: Riga
+Classification: COASTAL
+Reasoning: Riga is 20.1km from coast but has major port facilities with ocean access. Functionally coastal.
+--------------------------------------------------------------------------------
+
+Country: Macau
+Capital: 
+Classification: NON-COASTAL
+Reasoning: Missing data for Macau. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Saint Martin
+Capital: Marigot
+Classification: COASTAL
+Reasoning: Marigot is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Morocco
+Capital: Rabat
+Classification: COASTAL
+Reasoning: Rabat is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Monaco
+Capital: Monaco
+Classification: COASTAL
+Reasoning: Monaco is 0.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Moldova
+Capital: Chișinău
+Classification: NON-COASTAL
+Reasoning: Chișinău is in landlocked Moldova. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Madagascar
+Capital: Antananarivo
+Classification: NON-COASTAL
+Reasoning: Antananarivo is 160.3km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Maldives
+Capital: Malé
+Classification: COASTAL
+Reasoning: Malé is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Mexico
+Capital: Mexico City
+Classification: NON-COASTAL
+Reasoning: Mexico City is 249.7km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Marshall Islands
+Capital: Majuro
+Classification: COASTAL
+Reasoning: Majuro is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: North Macedonia
+Capital: Skopje
+Classification: NON-COASTAL
+Reasoning: Missing data for North Macedonia. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Mali
+Capital: Bamako
+Classification: NON-COASTAL
+Reasoning: Bamako is in landlocked Mali. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Malta
+Capital: Valletta
+Classification: COASTAL
+Reasoning: Valletta is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Myanmar
+Capital: Naypyidaw
+Classification: COASTAL
+Reasoning: Naypyidaw is only 10.0km from the ocean. Considered coastal due to proximity.
+--------------------------------------------------------------------------------
+
+Country: Montenegro
+Capital: Podgorica
+Classification: NON-COASTAL
+Reasoning: Podgorica is 40.1km from coast. Too far inland to be considered coastal.
+--------------------------------------------------------------------------------
+
+Country: Mongolia
+Capital: Ulan Bator
+Classification: NON-COASTAL
+Reasoning: Ulan Bator is in landlocked Mongolia. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Northern Mariana Islands
+Capital: Saipan
+Classification: COASTAL
+Reasoning: Saipan is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Mozambique
+Capital: Maputo
+Classification: COASTAL
+Reasoning: Maputo is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Mauritania
+Capital: Nouakchott
+Classification: COASTAL
+Reasoning: Nouakchott is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Montserrat
+Capital: Plymouth
+Classification: COASTAL
+Reasoning: Plymouth is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Martinique
+Capital: Fort-de-France
+Classification: NON-COASTAL
+Reasoning: Missing data for Martinique. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Mauritius
+Capital: Port Louis
+Classification: COASTAL
+Reasoning: Port Louis is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Malawi
+Capital: Lilongwe
+Classification: NON-COASTAL
+Reasoning: Lilongwe is in landlocked Malawi. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Malaysia
+Capital: Kuala Lumpur
+Classification: COASTAL
+Reasoning: Kuala Lumpur is 50.1km from coast but maintains significant port infrastructure with ocean access via waterways.
+--------------------------------------------------------------------------------
+
+Country: Mayotte
+Capital: Mamoudzou
+Classification: NON-COASTAL
+Reasoning: Missing data for Mayotte. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Namibia
+Capital: Windhoek
+Classification: NON-COASTAL
+Reasoning: Windhoek is 270.6km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: New Caledonia
+Capital: Nouméa
+Classification: COASTAL
+Reasoning: Nouméa is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Niger
+Capital: Niamey
+Classification: NON-COASTAL
+Reasoning: Niamey is in landlocked Niger. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Norfolk Island
+Capital: Kingston
+Classification: COASTAL
+Reasoning: Kingston is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Nigeria
+Capital: Abuja
+Classification: NON-COASTAL
+Reasoning: Abuja is 450.3km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Nicaragua
+Capital: Managua
+Classification: COASTAL
+Reasoning: Managua is 49.9km from coast but has major port facilities with ocean access. Functionally coastal.
+--------------------------------------------------------------------------------
+
+Country: Niue
+Capital: Alofi
+Classification: COASTAL
+Reasoning: Alofi is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Netherlands
+Capital: Amsterdam
+Classification: COASTAL
+Reasoning: Amsterdam is 10.1km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Norway
+Capital: Oslo
+Classification: COASTAL
+Reasoning: Oslo is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Nepal
+Capital: Kathmandu
+Classification: NON-COASTAL
+Reasoning: Kathmandu is in landlocked Nepal. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Nauru
+Capital: Yaren
+Classification: COASTAL
+Reasoning: Yaren is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: New Zealand
+Capital: Wellington
+Classification: COASTAL
+Reasoning: Wellington is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Oman
+Capital: Muscat
+Classification: COASTAL
+Reasoning: Muscat is 0.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Pakistan
+Capital: Islamabad
+Classification: NON-COASTAL
+Reasoning: Islamabad is 1105.3km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Panama
+Capital: Panama City
+Classification: COASTAL
+Reasoning: Panama City is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Pitcairn Islands
+Capital: Adamstown
+Classification: COASTAL
+Reasoning: Adamstown is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Peru
+Capital: Lima
+Classification: COASTAL
+Reasoning: Lima is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Philippines
+Capital: Manila
+Classification: COASTAL
+Reasoning: Manila is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Palau
+Capital: Ngerulmud
+Classification: COASTAL
+Reasoning: Ngerulmud is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Papua New Guinea
+Capital: Port Moresby
+Classification: COASTAL
+Reasoning: Port Moresby is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Poland
+Capital: Warsaw
+Classification: NON-COASTAL
+Reasoning: Warsaw is 249.7km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Puerto Rico
+Capital: San Juan
+Classification: COASTAL
+Reasoning: San Juan is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: North Korea
+Capital: Pyongyang
+Classification: COASTAL
+Reasoning: Pyongyang is 50.1km from coast but maintains significant port infrastructure with ocean access via waterways.
+--------------------------------------------------------------------------------
+
+Country: Portugal
+Capital: Lisbon
+Classification: COASTAL
+Reasoning: Lisbon is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Paraguay
+Capital: Asunción
+Classification: NON-COASTAL
+Reasoning: Asunción is in landlocked Paraguay. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Palestine
+Capital: Ramallah
+Classification: NON-COASTAL
+Reasoning: Ramallah is 60.0km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: French Polynesia
+Capital: Papeetē
+Classification: COASTAL
+Reasoning: Papeetē is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Qatar
+Capital: Doha
+Classification: COASTAL
+Reasoning: Doha is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Réunion
+Capital: Saint-Denis
+Classification: NON-COASTAL
+Reasoning: Missing data for Réunion. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Romania
+Capital: Bucharest
+Classification: NON-COASTAL
+Reasoning: Bucharest is 201.8km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Russia
+Capital: Moscow
+Classification: NON-COASTAL
+Reasoning: Moscow is 644.2km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Rwanda
+Capital: Kigali
+Classification: NON-COASTAL
+Reasoning: Kigali is in landlocked Rwanda. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Saudi Arabia
+Capital: Riyadh
+Classification: NON-COASTAL
+Reasoning: Riyadh is 369.2km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Sudan
+Capital: Khartoum
+Classification: NON-COASTAL
+Reasoning: Khartoum is 637.0km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Senegal
+Capital: Dakar
+Classification: COASTAL
+Reasoning: Dakar is 0.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Singapore
+Capital: Singapore
+Classification: COASTAL
+Reasoning: Singapore is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: South Georgia
+Capital: King Edward Point
+Classification: NON-COASTAL
+Reasoning: Missing data for South Georgia. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Svalbard and Jan Mayen
+Capital: Longyearbyen
+Classification: NON-COASTAL
+Reasoning: Missing data for Svalbard and Jan Mayen. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Solomon Islands
+Capital: Honiara
+Classification: COASTAL
+Reasoning: Honiara is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Sierra Leone
+Capital: Freetown
+Classification: COASTAL
+Reasoning: Freetown is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: El Salvador
+Capital: San Salvador
+Classification: NON-COASTAL
+Reasoning: San Salvador is 29.9km from coast. Too far inland to be considered coastal.
+--------------------------------------------------------------------------------
+
+Country: San Marino
+Capital: City of San Marino
+Classification: NON-COASTAL
+Reasoning: City of San Marino is in landlocked San Marino. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Somalia
+Capital: Mogadishu
+Classification: COASTAL
+Reasoning: Mogadishu is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Saint Pierre and Miquelon
+Capital: Saint-Pierre
+Classification: COASTAL
+Reasoning: Saint-Pierre is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Serbia
+Capital: Belgrade
+Classification: NON-COASTAL
+Reasoning: Belgrade is in landlocked Serbia. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: South Sudan
+Capital: Juba
+Classification: NON-COASTAL
+Reasoning: Juba is in landlocked South Sudan. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: São Tomé and Príncipe
+Capital: São Tomé
+Classification: NON-COASTAL
+Reasoning: Missing data for São Tomé and Príncipe. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Suriname
+Capital: Paramaribo
+Classification: COASTAL
+Reasoning: Paramaribo is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Slovakia
+Capital: Bratislava
+Classification: NON-COASTAL
+Reasoning: Bratislava is in landlocked Slovakia. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Slovenia
+Capital: Ljubljana
+Classification: NON-COASTAL
+Reasoning: Ljubljana is 80.5km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Sweden
+Capital: Stockholm
+Classification: COASTAL
+Reasoning: Stockholm is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Eswatini
+Capital: Lobamba
+Classification: NON-COASTAL
+Reasoning: Missing data for Eswatini. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Sint Maarten
+Capital: Philipsburg
+Classification: COASTAL
+Reasoning: Philipsburg is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Seychelles
+Capital: Victoria
+Classification: COASTAL
+Reasoning: Victoria is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Syria
+Capital: Damascus
+Classification: NON-COASTAL
+Reasoning: Damascus is 90.0km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Turks and Caicos Islands
+Capital: Cockburn Town
+Classification: COASTAL
+Reasoning: Cockburn Town is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Chad
+Capital: N'Djamena
+Classification: NON-COASTAL
+Reasoning: N'Djamena is in landlocked Chad. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Togo
+Capital: Lomé
+Classification: COASTAL
+Reasoning: Lomé is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Thailand
+Capital: Bangkok
+Classification: COASTAL
+Reasoning: Bangkok is 29.9km from coast but has major port facilities with ocean access. Functionally coastal.
+--------------------------------------------------------------------------------
+
+Country: Tajikistan
+Capital: Dushanbe
+Classification: NON-COASTAL
+Reasoning: Dushanbe is in landlocked Tajikistan. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Tokelau
+Capital: Fakaofo
+Classification: COASTAL
+Reasoning: Fakaofo is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Turkmenistan
+Capital: Ashgabat
+Classification: NON-COASTAL
+Reasoning: Ashgabat is in landlocked Turkmenistan. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Timor-Leste
+Capital: Dili
+Classification: COASTAL
+Reasoning: Dili is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Tonga
+Capital: Nuku'alofa
+Classification: COASTAL
+Reasoning: Nuku'alofa is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Trinidad and Tobago
+Capital: Port of Spain
+Classification: COASTAL
+Reasoning: Port of Spain is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Tunisia
+Capital: Tunis
+Classification: COASTAL
+Reasoning: Tunis is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: Türkiye
+Capital: Ankara
+Classification: NON-COASTAL
+Reasoning: Missing data for Türkiye. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Tuvalu
+Capital: Funafuti
+Classification: COASTAL
+Reasoning: Funafuti is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Taiwan
+Capital: Taipei
+Classification: NON-COASTAL
+Reasoning: Taipei is on an island but 29.9km from coast, indicating it's inland on a large island.
+--------------------------------------------------------------------------------
+
+Country: Tanzania
+Capital: Dodoma
+Classification: COASTAL
+Reasoning: Dodoma is only 10.0km from the ocean. Considered coastal due to proximity.
+--------------------------------------------------------------------------------
+
+Country: Uganda
+Capital: Kampala
+Classification: NON-COASTAL
+Reasoning: Kampala is in landlocked Uganda. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Ukraine
+Capital: Kyiv
+Classification: NON-COASTAL
+Reasoning: Kyiv is 411.8km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: United States Minor Outlying Islands
+Capital: 
+Classification: NON-COASTAL
+Reasoning: Missing data for United States Minor Outlying Islands. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Uruguay
+Capital: Montevideo
+Classification: COASTAL
+Reasoning: Montevideo is 10.0km from coast and has a major international seaport. Clearly coastal.
+--------------------------------------------------------------------------------
+
+Country: United States
+Capital: Washington D.C.
+Classification: NON-COASTAL
+Reasoning: Washington D.C. is 50.1km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Uzbekistan
+Capital: Tashkent
+Classification: NON-COASTAL
+Reasoning: Tashkent is in landlocked Uzbekistan. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Vatican City
+Capital: Vatican City
+Classification: NON-COASTAL
+Reasoning: Vatican City is in landlocked Vatican City. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Saint Vincent and the Grenadines
+Capital: Kingstown
+Classification: COASTAL
+Reasoning: Kingstown is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Venezuela
+Capital: Caracas
+Classification: COASTAL
+Reasoning: Caracas is 19.9km from coast but has major port facilities with ocean access. Functionally coastal.
+--------------------------------------------------------------------------------
+
+Country: British Virgin Islands
+Capital: Road Town
+Classification: COASTAL
+Reasoning: Road Town is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: United States Virgin Islands
+Capital: Charlotte Amalie
+Classification: NON-COASTAL
+Reasoning: Missing data for United States Virgin Islands. Cannot classify without distance information.
+--------------------------------------------------------------------------------
+
+Country: Vietnam
+Capital: Hanoi
+Classification: NON-COASTAL
+Reasoning: Hanoi is 100.2km from coast. Clearly inland, not coastal.
+--------------------------------------------------------------------------------
+
+Country: Vanuatu
+Capital: Port Vila
+Classification: COASTAL
+Reasoning: Port Vila is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Wallis and Futuna
+Capital: Mata-Utu
+Classification: COASTAL
+Reasoning: Mata-Utu is on an island nation with distance 10.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Samoa
+Capital: Apia
+Classification: COASTAL
+Reasoning: Apia is on an island nation with distance 0.0km from coast. Island capitals are inherently coastal.
+--------------------------------------------------------------------------------
+
+Country: Yemen
+Capital: Sana'a
+Classification: NON-COASTAL
+Reasoning: Sana'a is 150.5km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: South Africa
+Capital: Pretoria,Bloemfontein,Cape Town
+Classification: NON-COASTAL
+Reasoning: Pretoria,Bloemfontein,Cape Town is 450.8km from the nearest coastline. Definitively inland/non-coastal.
+--------------------------------------------------------------------------------
+
+Country: Zambia
+Capital: Lusaka
+Classification: NON-COASTAL
+Reasoning: Lusaka is in landlocked Zambia. No access to ocean.
+--------------------------------------------------------------------------------
+
+Country: Zimbabwe
+Capital: Harare
+Classification: NON-COASTAL
+Reasoning: Harare is in landlocked Zimbabwe. No access to ocean.
+--------------------------------------------------------------------------------
+
+================================================================================
+SUMMARY
+================================================================================
+Total capitals classified: 250
+Coastal capitals: 125
+Non-coastal capitals: 125
+Percentage coastal: 50.0%
