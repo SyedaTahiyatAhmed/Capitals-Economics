@@ -149,6 +149,7 @@ def main():
     coastal_count = 0
     non_coastal_count = 0
 
+    # assign capitals
     for row in rows:
         is_coastal, reasoning = classify_capital(row)
         row['is_coastal_guess'] = is_coastal
